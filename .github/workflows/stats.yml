@@ -19,6 +19,7 @@ jobs:
           card: stats
           path: dist/stats.svg
           options: username=${{ github.repository_owner }}&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false
+          token: ${{ secrets.GITHUB_TOKEN }}
       - name: Push stats to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
