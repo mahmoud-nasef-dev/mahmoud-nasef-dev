@@ -5,7 +5,7 @@
 <br /><br />
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C9A86A&center=true&vCenter=true&width=620&lines=Building+AI+bots+for+students;Turning+lecture+PDFs+into+quizzes;Learning+Python+%26+LLMs+every+day" alt="Building AI bots for students, turning lecture PDFs into quizzes, learning Python and LLMs every day" />
 <br />
-[!GitHub](https://github.com/mahmoud-nasef-dev)
+<a href="https://github.com/mahmoud-nasef-dev"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 &nbsp;
 <img src="https://komarev.com/ghpvc/?username=mahmoud-nasef-dev&label=Profile%20views&color=161b22&style=flat" alt="Profile views" />
 </div>
@@ -71,13 +71,13 @@ Tech stack
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,flask,sqlite,html,css,git,github,vscode&theme=dark&perline=8" alt="Python, Flask, SQLite, HTML, CSS, Git, GitHub, VS Code" />
 <br /><br />
-!Google Gemini
+<a href="https://ai.google.dev/"><img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
 &nbsp;
-!Telegram
+<a href="https://telegram.org/"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 &nbsp;
-!Ollama
+<a href="https://ollama.com/"><img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" /></a>
 &nbsp;
-!Railway
+<a href="https://railway.com/"><img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" /></a>
 </div>
 <br />
 <!-- ══════════ STATS · ثيم GitHub الداكن، من غير حدود ══════════ -->
@@ -113,13 +113,13 @@ Make the most of the GitHub Student Developer Pack
 <!-- ══════════ CONNECT & FOOTER ══════════ -->
 <div align="center">
 Connect with me
-[!GitHub](https://github.com/mahmoud-nasef-dev)
+<a href="https://github.com/mahmoud-nasef-dev"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 &nbsp;
-[!LinkedIn](https://www.linkedin.com/in/mahmoud-nasef-555035344)
+<a href="https://www.linkedin.com/in/mahmoud-nasef-555035344"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 &nbsp;
-[!Facebook](https://www.facebook.com/share/1FXDccHV3A/)
+<a href="https://www.facebook.com/share/1FXDccHV3A/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a> <a href="mailto:mahmoudnasef363@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 &nbsp;
-[!Zaker Bot](https://github.com/mahmoud-nasef-dev/zaker-bot)
+<a href="https://github.com/mahmoud-nasef-dev/zaker-bot"><img src="https://img.shields.io/badge/Zaker%20Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Zaker Bot" /></a>
 <br />
 If Zaker helped you study, star the repo — it really motivates me to keep building.
 </div>
