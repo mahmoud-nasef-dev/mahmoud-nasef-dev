@@ -13,7 +13,7 @@
 - **MAATIX** — an AI reasoning system in progress: generate, test, criticise, verify, and improve its own solutions. Not on GitHub yet.
 - **MATIX** — a Linux distribution based on Arch / CachyOS with KDE, tested in VirtualBox. Not on GitHub yet.
 - **StudyMate** — a task organiser for students (team project, I am the project manager).
-- **Hult Prize website** — an Arabic website for my university's Hult Prize community. Not on GitHub yet.
+- **Hult Prize website** — an Arabic website for my university's Hult Prize community. ([hult-prize-website](https://github.com/mahmoud-nasef-dev/hult-prize-website))
 
 <h2 align="left">Tech stack</h2>
 
