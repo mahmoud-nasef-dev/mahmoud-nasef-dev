@@ -1,3 +1,5 @@
+![Banner](./banner.webp)
+
 <h1 align="left">Hi, I'm Mahmoud Nasef 👋</h1>
 
 <p align="left">CS & AI student at Menoufia National University, Egypt. I build small AI tools that solve real problems for students — mostly in Python.</p>
