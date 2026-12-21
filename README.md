@@ -1,59 +1,68 @@
-![Banner](./banner.webp)
+<h1 align="center">Hi there, I'm Mahmoud Nasef 👋</h1>
+<p align="center"><code>@mahmoud-nasef-dev</code></p>
 
-<h1 align="left">Hi, I'm Mahmoud Nasef 👋</h1>
+---
 
-<p align="left">CS &amp; AI student at Menoufia National University, Egypt. I build AI bots and tools that solve real problems for students — in Python and JavaScript.</p>
+<h3 align="center">Software Developer | AI, Automation, Bots, Web & Product Building — مطوّر برمجيات | ذكاء اصطناعي وأتمتة وبوتات وتطوير ويب وبناء منتجات</h3>
 
-<h2 align="left">About me</h2>
+<p align="center">I design and build software products end to end — from AI-powered tools, intelligent agents and smart bots to automation systems and modern web experiences. I turn ideas into reliable, real-world products that solve meaningful problems, save time, and create value.
 
-<p align="left">I'm a first-year Computer Science student, and I learn by building. I started with Telegram and WhatsApp bots, and now I'm exploring how AI can reason about a problem instead of just answering it — plus running LLMs locally with Ollama.<br><br>Right now I'm learning: Python, Node.js, SQLite, Git, and local LLMs.</p>
+أصمّم وأبني منتجات برمجية متكاملة — من أدوات الذكاء الاصطناعي والوكلاء الأذكياء والبوتات الذكية إلى أنظمة الأتمتة وتجارب الويب الحديثة. أحوّل الأفكار إلى منتجات موثوقة وحقيقية تحل مشكلات مهمة، وتختصر الوقت، وتصنع قيمة فعلية. Based in Egypt.</p>
 
-<h2 align="left">What I'm building</h2>
+---
 
-- 🎓 **UniMate** — a Telegram library of final-revision videos for all 9 first-year subjects at my faculty, with a force-subscribe channel gate and an admin panel. Live since December 2026, with 100+ users on its first night. ([unimate-bot](https://github.com/mahmoud-nasef-dev/unimate-bot))
-- 🤖 **MATIX** — a WhatsApp group bot (Node.js + Baileys): group management, games, a bank/economy game with a shop, fake stocks and bets, song and short-video downloads, and AI replies. *(private repo)*
-- 📚 **Zaker Bot** — a Telegram AI study assistant that reads lecture PDFs, explains them in Arabic, makes quizzes, and tracks XP. ([zaker-bot](https://github.com/mahmoud-nasef-dev/zaker-bot))
-- 🏆 **Hult Prize website** — an Arabic RTL website for my university's Hult Prize community. ([hult-prize-website](https://github.com/mahmoud-nasef-dev/hult-prize-website))
-- 🧠 **Nasef** — a live AI teacher in progress: upload a file, and it explains it live on a whiteboard in Egyptian Arabic while you can interrupt and ask questions.
-- 📋 **StudyMate** — a task organiser for students (team project, I am the project manager).
+- 🔭 I'm currently working on **AI-powered software products, intelligent agents, smart bots, automation systems, and modern web experiences | منتجات برمجية مدعومة بالذكاء الاصطناعي ووكلاء أذكياء وبوتات وأنظمة أتمتة وتجارب ويب حديثة**
+- 🌱 I'm currently learning **Advanced AI systems, scalable automation, and product engineering | أنظمة ذكاء اصطناعي متقدمة وأتمتة قابلة للتوسع وهندسة المنتجات**
+- 💬 Ask me about Software development, AI agents, automation, bots, web development, and building real products | تطوير البرمجيات ووكلاء الذكاء الاصطناعي والأتمتة والبوتات وتطوير الويب وبناء منتجات حقيقية
 
-<h2 align="left">Tech stack</h2>
+---
 
-<div align="left">
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="30" alt="sqlite logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-
+<div align="center">
+  <a href="https://www.linkedin.com/in/mahmoud-nasef-555035344"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn connect" /></a>
+  <a href="mailto:mahmoudnasef363@gmail.com"><img src="https://img.shields.io/badge/Email-mahmoudnasef363@gmail.com-EA4335?style=for-the-badge&amp;logo=gmail" alt="Email mahmoudnasef363@gmail.com" /></a>
 </div>
+
+---
+
+<h3 align="center">Pinned Repositories</h3>
+
+<p align="center"><a href="https://github.com/mahmoud-nasef-dev/unimate-bot"><b>unimate-bot</b></a> · ⭐ 0<br><sub>Smart Telegram bot delivering organized video lessons and review resources through a fast, automated experience. | بوت تيليجرام ذكي يقدّم دروس فيديو وملفات مراجعة منظمة من خلال تجربة سريعة ومؤتمتة.</sub></p>
+
+<p align="center"><a href="https://github.com/mahmoud-nasef-dev/hult-prize-website"><b>hult-prize-website</b></a> · ⭐ 0<br><sub>Modern, responsive website built to present an innovation competition through a polished digital experience. | موقع حديث ومتجاوب يعرض مسابقة للابتكار من خلال تجربة رقمية متقنة.</sub></p>
+
+<p align="center"><a href="https://github.com/mahmoud-nasef-dev/zaker-bot"><b>zaker-bot</b></a> · ⭐ 0<br><sub>Intelligent Telegram assistant for organizing learning resources and accessing study content quickly. | مساعد تيليجرام ذكي لتنظيم مصادر التعلم والوصول إلى المحتوى بسرعة.</sub></p>
+
+---
+
+<h3 align="center">Tech Stack & Tooling</h3>
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/mahmoud-nasef-dev/mahmoud-nasef-dev/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/mahmoud-nasef-dev/mahmoud-nasef-dev/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+![TypeScript](https://img.shields.io/badge/TypeScript-f97316?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-f97316?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-f97316?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-f97316?style=for-the-badge) ![Node.js](https://img.shields.io/badge/Node.js-f97316?style=for-the-badge) ![HTML](https://img.shields.io/badge/HTML-f97316?style=for-the-badge) ![CSS](https://img.shields.io/badge/CSS-f97316?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-f97316?style=for-the-badge) ![GitHub](https://img.shields.io/badge/GitHub-f97316?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-f97316?style=for-the-badge) ![Cloudflare](https://img.shields.io/badge/Cloudflare-f97316?style=for-the-badge) ![Telegram Bots](https://img.shields.io/badge/Telegram%20Bots-f97316?style=for-the-badge) ![WhatsApp Bots](https://img.shields.io/badge/WhatsApp%20Bots-f97316?style=for-the-badge) ![AI APIs](https://img.shields.io/badge/AI%20APIs-f97316?style=for-the-badge)
 
 </div>
 
-<h2 align="left">Connect with me</h2>
+---
 
-<div align="left">
+<h3 align="center">GitHub Activity & Streak</h3>
 
-  <a href="mailto:mahmoudnasef363@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/mahmoud-nasef-555035344">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.facebook.com/share/1FXDccHV3A/">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" height="35" alt="facebook logo"  />
-  </a>
-
+<div align="center">
+  <img src="https://readcraft.harshx.in/api/github/mahmoud-nasef-dev/stats.svg?accent=f97316" alt="GitHub stats" />
+  <img src="https://readcraft.harshx.in/api/github/mahmoud-nasef-dev/streak.svg?accent=f97316" alt="Contribution streak" />
 </div>
 
-<img src="https://raw.githubusercontent.com/mahmoud-nasef-dev/mahmoud-nasef-dev/snake-output/snake.svg" alt="Snake animation" />
+<br>
+
+<div align="center">
+  <img src="https://readcraft.harshx.in/api/github/mahmoud-nasef-dev/graph.svg?accent=f97316" alt="Contribution graph" />
+</div>
+
+<br>
+
+<img src="https://readcraft.harshx.in/api/github/mahmoud-nasef-dev/languages.svg?accent=f97316" alt="Top languages" width="100%" />
+
+<br>
+
+---
+
+<p align="center"><sub>Made with <a href="https://readcraft.harshx.in">ReadCraft</a></sub></p>
